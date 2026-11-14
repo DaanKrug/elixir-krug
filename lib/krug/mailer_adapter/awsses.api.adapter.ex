@@ -54,7 +54,7 @@ defmodule Krug.AwsSesApiAdapter do
   end
   
   defp handle_response({:ok, response}) do
-    Logger.info("SES email sent successfully: #{inspect(response)}")
+    # Logger.info("SES email sent successfully: #{inspect(response)}")
     {:ok, response}
   end
 

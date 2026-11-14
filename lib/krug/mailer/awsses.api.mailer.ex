@@ -28,12 +28,12 @@ defmodule Krug.AWSSESApiMailer do
   end
 
   defp deliver_and_debugg_sent(email,config,adapter) do
-    Logger.debug(fn ->
-      """
-      Sending email with #{inspect(adapter)}:
-      #{inspect(email, limit: 150)}
-      """
-    end)
+    #Logger.debug(fn ->
+    #  """
+    #  Sending email with #{inspect(adapter)}:
+    #  #{inspect(email, limit: 150)}
+    #  """
+    #end)
     email
       |> adapter.deliver(config)
       |> handle_deliver_response()
@@ -47,13 +47,13 @@ defmodule Krug.AWSSESApiMailer do
     false
   end
   
-  defp debugg_unsent(email) do
-    Logger.debug(fn ->
-      """
-      Email was not sent because recipients are empty.
-      Full email - #{inspect(email, limit: 150)}
-      """
-    end)
+  defp debugg_unsent(_email) do
+    #Logger.debug(fn ->
+    #  """
+    #  Email was not sent because recipients are empty.
+    #  Full email - #{inspect(email, limit: 150)}
+    #  """
+    #end)
     false
   end
 
