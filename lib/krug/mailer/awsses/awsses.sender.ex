@@ -9,7 +9,8 @@ defmodule Krug.AwsSesMailSender do
   @moduledoc since: "0.4.7"
   
   alias Krug.GenericMail
-  alias Krug.GenericSMTPMailer
+  alias Krug.AWSSESApiMailer
+  #alias Krug.GenericSMTPMailer
 
 
 
@@ -75,8 +76,7 @@ defmodule Krug.AwsSesMailSender do
   	                    password: email_configuration.sender_password, 
   	                    port: 587}
   	    GenericMail.get_email(email_configuration,title,body,tto)
-          |> GenericSMTPMailer.deliver_now(credentials)
-        true
+          |> AWSSESApiMailer.deliver_now(credentials)
   	  rescue
   	    _ -> false
   	  end
