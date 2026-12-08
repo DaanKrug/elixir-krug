@@ -3,6 +3,8 @@
 **A Utilitary package functionalities (Mnesia|Sanitizer|Ecto|Bamboo SMTP mail and others) 
 modules for improve a secure performatic development.**
 
+This library is checked for vulnerability at publish time.
+
 ## Installation
 
 The package can be installed by adding `krug` to your list of dependencies in `mix.exs`:
@@ -10,7 +12,7 @@ The package can be installed by adding `krug` to your list of dependencies in `m
 ```elixir
 def deps do
   [
-    {:krug, "~> 2.0.35"}
+    {:krug, "~> 3.0.2"}
   ]
 end
 ```

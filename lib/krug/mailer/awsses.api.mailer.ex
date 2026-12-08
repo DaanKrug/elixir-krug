@@ -2,7 +2,7 @@ defmodule Krug.AWSSESApiMailer do
 
   @moduledoc false
 
-  require Logger
+  #require Logger
   alias Bamboo.Formatter
   alias Krug.MapUtil
 
