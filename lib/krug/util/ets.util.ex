@@ -28,7 +28,7 @@ defmodule Krug.EtsUtil do
     end
   
   end
-  ``
+  ```
   
   Visibility can be one of ["public","protected","private"] as 
   in ets documentation. By default the value is "protected", as

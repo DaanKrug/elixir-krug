@@ -6,7 +6,7 @@ defmodule Krug.MixProject do
   def project do
     [
       app: :krug,
-      version: "3.0.5",
+      version: "3.0.6",
       elixir: "~> 1.20",
       source_url: @project_url,
       homepage_url: @project_url,
@@ -37,14 +37,13 @@ defmodule Krug.MixProject do
       {:dialyxir, "~> 1.4", only: :dev, runtime: false},
       {:sobelow, "~> 0.15", only: [:dev, :test], runtime: false},
       {:bcrypt_elixir, "~> 3.3"},
-      {:krug_poison, "~> 7.0.1"},
+      {:krug_poison, "~> 7.0.2"},
       {:httpoison, "~> 3.0"},
       {:ex_aws, "~> 2.8"},
       {:ex_aws_ses, "~> 2.5"},
       {:ex_aws_s3, "~> 2.6"},
       {:bamboo, "~> 2.5.0"},
-      {:krug_bamboo_smtp, "~> 5.0.3"},
-      #  {:bamboo_config_adapter, "~> 1.1"},
+      {:krug_bamboo_smtp, "~> 5.0.4"},
       {:gen_smtp, "~> 1.3"}
     ]
   end

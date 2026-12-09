@@ -62,7 +62,7 @@ defmodule Krug.EctoEnviroment do
     end
 
   end
-  
+  ```   
   """
   @callback get_enviroment(type :: String.t()) :: [String.t()]
   
